@@ -44,7 +44,7 @@ function loadPage(page) {
 
     if (page === "contact") {
         content.innerHTML = `
-            <a href="https://discord.gg/SEU-LINK" target="_blank" class="discord-btn">
+            <a href="https://discord.gg/cE3MH7jTcz" target="_blank" class="discord-btn">
                 ENTRAR NO DISCORD
             </a>
         `;
