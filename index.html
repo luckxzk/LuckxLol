@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+ <meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta charset="UTF-8">
+<title>Luckx</title>
+
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<canvas id="bg"></canvas>
+
+
+<div class="music-player">
+    <button onclick="toggleMusic()" id="playBtn">⏸</button>
+    <button onclick="volumeDown()">−</button>
+    <button onclick="volumeUp()">+</button>
+</div>
+
+
+<div id="content" class="center"></div>
+
+
+<div class="bottom-menu">
+    <a onclick="loadPage('home')">home</a>
+    <a onclick="loadPage('shop')">mercadoria</a>
+    <a onclick="loadPage('contact')">contato</a>
+</div>
+
+
+<audio id="music" autoplay loop muted>
+    <source src="Music/ssstik.io_1777242407031.mp3" type="audio/mpeg">
+</audio>
+
+<script src="script.js"></script>
+</body>
+</html>
